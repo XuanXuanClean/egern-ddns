@@ -5,7 +5,7 @@ icon: network
 env_schema:
   UPDATE_URL:
     name: Worker 更新地址
-    description: https://egern-cf-ddns.z971864811.workers.dev/update
+    description: 更新地址
   DEVICE_TOKEN:
     name: 设备密钥
     description: 与设备保持一致
