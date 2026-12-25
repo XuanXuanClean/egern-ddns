@@ -12,14 +12,14 @@ env_schema:
 scriptings:
   - network:
       name: DDNS - 网络切换
-      script_url: https://YOUR_STATIC_HOST/ddns-sync.js
+      script_url: https://github.com/XuanXuanClean/egern-ddns/blob/main/ddns-sync.js
       timeout: 20
   - schedule:
       name: DDNS - 补偿检查
       cron: '*/5 * * * *'
-      script_url: https://YOUR_STATIC_HOST/ddns-sync.js
+      script_url: https://github.com/XuanXuanClean/egern-ddns/blob/main/ddns-sync.js
       timeout: 20
   - generic:
       name: DDNS - 手动检查
-      script_url: https://YOUR_STATIC_HOST/ddns-sync.js
+      script_url: https://github.com/XuanXuanClean/egern-ddns/blob/main/ddns-sync.js
       timeout: 20
