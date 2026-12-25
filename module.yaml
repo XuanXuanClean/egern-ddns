@@ -15,16 +15,16 @@ env_schema:
 scriptings:
   - network:
       name: DDNS - 网络变化检测
-      script_url: https://raw.githubusercontent.com/你的用户名/egern-ddns/main/ddns-sync.js
+      script_url: https://raw.githubusercontent.com/XuanXuanClean/egern-ddns/refs/heads/main/ddns-sync.js
       timeout: 20
 
   - schedule:
       name: DDNS - 定时补偿
       cron: "*/5 * * * *"
-      script_url: https://raw.githubusercontent.com/你的用户名/egern-ddns/main/ddns-sync.js
+      script_url: https://raw.githubusercontent.com/XuanXuanClean/egern-ddns/refs/heads/main/ddns-sync.js
       timeout: 20
 
   - generic:
       name: DDNS - 手动检查
-      script_url: https://raw.githubusercontent.com/你的用户名/egern-ddns/main/ddns-sync.js
+      script_url: https://raw.githubusercontent.com/XuanXuanClean/egern-ddns/refs/heads/main/ddns-sync.js
       timeout: 20
