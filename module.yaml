@@ -1,25 +1,30 @@
-name: Egern Cloudflare DDNS Sync
-description: 网络变化时自动校验并同步 Cloudflare A 记录
-author: Community
-icon: network
+
+name: Egern Cloudflare DDNS
+description: 网络切换时自动同步 Cloudflare DNS
+author: Eason
+
 env_schema:
   UPDATE_URL:
-    name: Worker 更新地址
-    description: 更新地址
+    name: Worker 更新接口
+    description: 填写完整的 HTTPS Worker /update 地址
+
   DEVICE_TOKEN:
-    name: 设备密钥
-    description: 与设备保持一致
+    name: 设备认证密钥
+    description: 与 Worker DEVICE_TOKEN 保持一致
+
 scriptings:
   - network:
-      name: DDNS - 网络切换
-      script_url: https://github.com/XuanXuanClean/egern-ddns/blob/main/ddns-sync.js
+      name: DDNS - 网络变化检测
+      script_url: https://raw.githubusercontent.com/你的用户名/egern-ddns/main/ddns-sync.js
       timeout: 20
+
   - schedule:
-      name: DDNS - 补偿检查
-      cron: '*/5 * * * *'
-      script_url: https://github.com/XuanXuanClean/egern-ddns/blob/main/ddns-sync.js
+      name: DDNS - 定时补偿
+      cron: "*/5 * * * *"
+      script_url: https://raw.githubusercontent.com/你的用户名/egern-ddns/main/ddns-sync.js
       timeout: 20
+
   - generic:
       name: DDNS - 手动检查
-      script_url: https://github.com/XuanXuanClean/egern-ddns/blob/main/ddns-sync.js
+      script_url: https://raw.githubusercontent.com/你的用户名/egern-ddns/main/ddns-sync.js
       timeout: 20
