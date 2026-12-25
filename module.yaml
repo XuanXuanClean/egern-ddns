@@ -8,7 +8,7 @@ env_schema:
     description: https://egern-cf-ddns.z971864811.workers.dev/update
   DEVICE_TOKEN:
     name: 设备密钥
-    description: 39e2deb780dc0678879ef1ee826e36d38dc18594e62935e7644f2aa8a937077f
+    description: 与设备保持一致
 scriptings:
   - network:
       name: DDNS - 网络切换
